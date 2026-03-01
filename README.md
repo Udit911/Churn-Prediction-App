@@ -34,12 +34,3 @@ In the dataset, roughly 75% of customers stayed and 25% churned. A standard mode
 * **Modeling:** Trained and evaluated multiple models (Logistic Regression, Decision Trees). The final chosen model is a **Random Forest Classifier** due to its superior performance in capturing complex, non-linear feature interactions.
 
 ---
-
-## 🚀 How to Run the App Locally
-
-If you want to test the Streamlit web application on your own machine, follow these steps:
-
-**1. Clone the repository:**
-```bash
-git clone https://github.com/Udit911/Churn-Prediction-App.git
-cd Churn-Prediction-App
