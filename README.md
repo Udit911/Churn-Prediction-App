@@ -34,3 +34,4 @@ In the dataset, roughly 75% of customers stayed and 25% churned. A standard mode
 * **Modeling:** Trained and evaluated multiple models (Logistic Regression, Decision Trees). The final chosen model is a **Random Forest Classifier** due to its superior performance in capturing complex, non-linear feature interactions.
 
 ---
+**Author**-Udit Kumar Bhatore
